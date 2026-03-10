@@ -66,7 +66,7 @@ public final class Swerve extends GRRSubsystem {
         .setMoveFF(0.02, 0.1)
         .setTurnPID(0.21, 0.0, 0.1)
         .setBrakeMode(true, true)
-        .setLimits(3, 0.05, 13.0, 7.0, 27.5)
+        .setLimits(1, 0.05, 13.0, 7.0, 27.5)
         .setDriverProfile(4.5, 1.0, 0.15, 4.2, 2.0, 0.05)
         .setPowerProperties(Constants.kVoltage, 40.0, 40.0, 30.0, 30.0)
         .setMechanicalProperties(5.4, 12.1, 4.5, Units.inchesToMeters(4.0))
